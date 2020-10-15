@@ -119,136 +119,91 @@ The scoring framework is found below. All metrics are scored on a scale of 0 - 3
 <table>
   <tr>
    <td></td>
-   <td><p style="text-align: right"><strong>Entry Tool</strong></p></td>
-   <td><p style="text-align: right"><strong>Upload Tool</strong></p></td>
-   <td><p style="text-align: right"><strong>External Tool</strong></p></td>
-   <td><p style="text-align: right"><strong>Analysis Tool</strong></p></td>
-   <td><p style="text-align: right"><strong>Storage Tool</strong></p></td>
+   <td><strong>Entry Tool</strong></td>
+   <td><strong>Upload Tool</strong></td>
+   <td><strong>External Tool</strong></td>
+   <td><strong>Analysis Tool</strong></td>
+   <td><strong>Storage Tool</strong></td>
   </tr>
   <tr>
-   <td><strong>Impact</strong>
-<p>
-How impactful would this be in respect to delivering on our vision of reducing time spent generating insights?
+   <td>
+      <strong>Impact</strong>
+      How impactful would this be in respect to delivering on our vision of reducing time spent generating insights?
    </td>
-   <td><p style="text-align: right">
- 3</p>
-
-   </td>
-   <td><p style="text-align: right">
-3</p>
-
-   </td>
-   <td><p style="text-align: right">
-2</p>
-
-   </td>
-   <td><p style="text-align: right">
-1</p>
-
-   </td>
-   <td><p style="text-align: right">
-3</p>
-
-   </td>
+   <td>3</td>
+   <td>3</td>
+   <td>2</td>
+   <td>1</td>
+   <td>3</td>
   </tr>
   <tr>
    <td><strong>Users</strong>
-<p>
-What portion of our users would likely go ahead and use this tool immediately after it launched?
+   What portion of our users would likely go ahead and use this tool immediately after it launched?
    </td>
-   <td><p style="text-align: right">
-2</p>
-
-   </td>
-   <td><p style="text-align: right">
-2</p>
-
-   </td>
-   <td><p style="text-align: right">
-3</p>
-
-   </td>
-   <td><p style="text-align: right">
-2</p>
-
-   </td>
-   <td><p style="text-align: right">
-3</p>
-
-   </td>
+   <td>2</td>
+   <td>2</td>
+   <td>3</td>
+   <td>2</td>
+   <td>3</td>
   </tr>
   <tr>
-   <td><strong>Dependency \
-</strong>How much do other tools require this tool to be built to work? 
+   <td>
+      <strong>Dependency</strong>
+      How much do other tools require this tool to be built to work? 
    </td>
-   <td><p style="text-align: right">
-1</p>
-
-   </td>
-   <td><p style="text-align: right">
-1</p>
-
-   </td>
-   <td><p style="text-align: right">
-1</p>
-
-   </td>
-   <td><p style="text-align: right">
-0</p>
-
-   </td>
-   <td><p style="text-align: right">
-10</p>
-
-   </td>
+   <td>1</td>
+   <td>1</td>
+   <td>1</td>
+   <td>0</td>
+   <td>10</td>
   </tr>
   <tr>
-   <td><strong>Cost</strong>
-<p>
-What is the cost to deliver this? Cost includes man-hours as a proxy for difficulty and effort
+   <td>
+      <strong>Cost</strong>
+      What is the cost to deliver this? Cost includes man-hours as a proxy for difficulty and effort
    </td>
-   <td><p style="text-align: right">
-0</p>
+   <td>
+0
 
    </td>
-   <td><p style="text-align: right">
-1</p>
+   <td>
+1
 
    </td>
-   <td><p style="text-align: right">
-2</p>
+   <td>
+2
 
    </td>
-   <td><p style="text-align: right">
-1</p>
+   <td>
+1
 
    </td>
-   <td><p style="text-align: right">
-0</p>
+   <td>
+0
 
    </td>
   </tr>
   <tr>
    <td><strong>Total</strong>
    </td>
-   <td><p style="text-align: right">
-<strong>6</strong></p>
+   <td>
+<strong>6</strong>
 
    </td>
-   <td><p style="text-align: right">
-<strong>7</strong></p>
+   <td>
+<strong>7</strong>
 
    </td>
-   <td><p style="text-align: right">
-<strong>8</strong></p>
+   <td>
+<strong>8</strong>
 
    </td>
-   <td><p style="text-align: right">
-<strong>4</strong></p>
+   <td>
+<strong>4</strong>
 
    </td>
-   <td><p style="text-align: right">
-<strong>16</strong></p>
+   <td>
+<strong>16</strong>
 
    </td>
   </tr>
