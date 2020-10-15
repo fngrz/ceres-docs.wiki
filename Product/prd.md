@@ -127,7 +127,7 @@ The scoring framework is found below. All metrics are scored on a scale of 0 - 3
   </tr>
   <tr>
    <td>
-      <strong>Impact</strong>
+      <strong>Impact</strong><br>
       How impactful would this be in respect to delivering on our vision of reducing time spent generating insights?
    </td>
    <td>3</td>
@@ -137,7 +137,7 @@ The scoring framework is found below. All metrics are scored on a scale of 0 - 3
    <td>3</td>
   </tr>
   <tr>
-   <td><strong>Users</strong>
+   <td><strong>Users</strong><br>
    What portion of our users would likely go ahead and use this tool immediately after it launched?
    </td>
    <td>2</td>
@@ -148,7 +148,7 @@ The scoring framework is found below. All metrics are scored on a scale of 0 - 3
   </tr>
   <tr>
    <td>
-      <strong>Dependency</strong>
+      <strong>Dependency</strong><br>
       How much do other tools require this tool to be built to work? 
    </td>
    <td>1</td>
@@ -159,53 +159,22 @@ The scoring framework is found below. All metrics are scored on a scale of 0 - 3
   </tr>
   <tr>
    <td>
-      <strong>Cost</strong>
+      <strong>Cost</strong><br>
       What is the cost to deliver this? Cost includes man-hours as a proxy for difficulty and effort
    </td>
-   <td>
-0
-
-   </td>
-   <td>
-1
-
-   </td>
-   <td>
-2
-
-   </td>
-   <td>
-1
-
-   </td>
-   <td>
-0
-
-   </td>
+   <td>0</td>
+   <td>1</td>
+   <td>2</td>
+   <td>1</td>
+   <td>0</td>
   </tr>
   <tr>
-   <td><strong>Total</strong>
-   </td>
-   <td>
-<strong>6</strong>
-
-   </td>
-   <td>
-<strong>7</strong>
-
-   </td>
-   <td>
-<strong>8</strong>
-
-   </td>
-   <td>
-<strong>4</strong>
-
-   </td>
-   <td>
-<strong>16</strong>
-
-   </td>
+   <td><strong>Total</strong></td>
+   <td><strong>6</strong></td>
+   <td><strong>7</strong></td>
+   <td><strong>8</strong></td>
+   <td><strong>4</strong></td>
+   <td><strong>16</strong></td>
   </tr>
 </table>
 
