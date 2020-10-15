@@ -318,13 +318,13 @@ Based on this, our order of development would be:
 1. Level 1 - External users
     1. Can enter data into data sets they’ve been given access to by Level 2 or 3 users
 2. Level 2 - Internal users 
-    2. Can manage their own data structures
-    3. Can manage their own data sets
-    4. Can view and duplicate data structures owned by other users
-    5. Can view and export datasets owned by other users
-    6. Can grant other users access to their datasets to enter new data
+    1. Can manage their own data structures
+    2. Can manage their own data sets
+    3. Can view and duplicate data structures owned by other users
+    4. Can view and export datasets owned by other users
+    5. Can grant other users access to their datasets to enter new data
 3. Level 3 - Admins
-    7. Can do everything on Level 2 
-    8. Can upgrade and downgrade user levels
-    9. Can suspend users
-    10. Can manage global data structures and datasets (i.e. primitives)
+    1. Can do everything on Level 2 
+    2. Can upgrade and downgrade user levels
+    3. Can suspend users
+    4. Can manage global data structures and datasets (i.e. primitives)
