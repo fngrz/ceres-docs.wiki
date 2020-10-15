@@ -20,6 +20,7 @@ How do we know this solution has succeeded? When users report drastically reduce
 4. It will provide the foundation for more advanced data analysis techniques – including machine learning 
 
 
+
 # What is it?
 ## Storage 
 A database solution that has the following features
@@ -66,6 +67,7 @@ A tool that allows users set up and run repeated analyses with new data as it is
 ![alt_text](images/image3.jpg "image_tooltip")
 
 
+
 # Prioritization
 We’re using a scored prioritization framework for products (features) to help determine our development roadmap.
 This is not in contrast to the success spectrum earlier developed, but helps support our team in implementation of our development plans in a manner that will drive the most value to users while the solution is being developed, while making the best use of resources.
@@ -75,65 +77,40 @@ The scoring framework is found below. All metrics are scored on a scale of 0 - 3
 
 <table>
   <tr>
-   <td>
-   </td>
-   <td><strong>0</strong>
-   </td>
-   <td><strong>1</strong>
-   </td>
-   <td><strong>2</strong>
-   </td>
-   <td><strong>3</strong>
-   </td>
+   <td></td>
+   <td><strong>0</strong></td>
+   <td><strong>1</strong></td>
+   <td><strong>2</strong></td>
+   <td><strong>3</strong></td>
   </tr>
   <tr>
-   <td>Impact
-   </td>
-   <td>No impact
-   </td>
-   <td>Some impact
-   </td>
-   <td>Significant impact
-   </td>
-   <td>Radical impact
-   </td>
+   <td>Impact</td>
+   <td>No impact</td>
+   <td>Some impact</td>
+   <td>Significant impact</td>
+   <td>Radical impact</td>
   </tr>
   <tr>
-   <td>Users
-   </td>
-   <td>No users
-   </td>
-   <td>Less than 30%
-   </td>
-   <td>Btw 30 & 70%
-   </td>
-   <td>Over 70%
-   </td>
+   <td>Users</td>
+   <td>No users</td>
+   <td>Less than 30%</td>
+   <td>Btw 30 & 70%</td>
+   <td>Over 70%</td>
   </tr>
   <tr>
-   <td>Dependent Apps
-   </td>
-   <td>No apps
-   </td>
-   <td>Only 1 app
-   </td>
-   <td>>=2 apps
-   </td>
-   <td>All apps  \
-(score of 10 assigned)
-   </td>
+   <td>Dependent Apps</td>
+   <td>No apps</td>
+   <td>Only 1 app</td>
+   <td>>=2 apps</td>
+   <td>All apps 
+   (score of 10 assigned)</td>
   </tr>
   <tr>
-   <td>Cost
-   </td>
-   <td>Significant cost
-   </td>
-   <td>Some cost
-   </td>
-   <td>Low cost
-   </td>
-   <td>No cost
-   </td>
+   <td>Cost</td>
+   <td>Significant cost</td>
+   <td>Some cost</td>
+   <td>Low cost</td>
+   <td>No cost</td>
   </tr>
 </table>
 
@@ -141,41 +118,12 @@ The scoring framework is found below. All metrics are scored on a scale of 0 - 3
 ## Scoring the Priorities
 <table>
   <tr>
-   <td>
-   </td>
-   <td><p style="text-align: right">
-<strong>Entry</strong></p>
-<p>
-<p style="text-align: right">
-<strong>Tool</strong></p>
-
-   </td>
-   <td><p style="text-align: right">
-<strong>Upload \
-Tool</strong></p>
-
-   </td>
-   <td><p style="text-align: right">
-<strong>External</strong></p>
-
-<p>
-<p style="text-align: right">
-<strong>Tool</strong></p>
-
-   </td>
-   <td><p style="text-align: right">
-<strong>Analysis \
-Tool</strong></p>
-
-   </td>
-   <td><p style="text-align: right">
-<strong>Storage</strong></p>
-
-<p>
-<p style="text-align: right">
-<strong>Tool</strong></p>
-
-   </td>
+   <td></td>
+   <td><p style="text-align: right"><strong>Entry Tool</strong></p></td>
+   <td><p style="text-align: right"><strong>Upload Tool</strong></p></td>
+   <td><p style="text-align: right"><strong>External Tool</strong></p></td>
+   <td><p style="text-align: right"><strong>Analysis Tool</strong></p></td>
+   <td><p style="text-align: right"><strong>Storage Tool</strong></p></td>
   </tr>
   <tr>
    <td><strong>Impact</strong>
